@@ -1,5 +1,169 @@
 # Changelog
 
+## 0.6.0
+
+### New
+- The London Eye turns and takes you up: the gate to its plaza is
+  open, a capsule's doors open as it passes the boarding platform, and
+  it carries you 135 m over the Thames, two minutes a turn (London's
+  half an hour in its settings), with its drive, its steel and its
+  doors heard quietly. Online too. The packages ship it, turned on.
+- The options explain themselves: a line under the options says what
+  the selected row does and what it costs most (GPU, CPU or video
+  memory), and when the cursor rests on a row a panel beside it tells
+  what each choice means, what it costs and when a change is felt.
+  Setting help under Advanced > Display turns it down or off.
+- Subtitle language: the cut-scenes' and story movies' subtitles in
+  French, German, Italian, Spanish or Dutch, whatever the speech
+  language. The disc has them in English alone; the translations are
+  the remaster's own.
+- Volumetric clouds at three levels (LOW, MEDIUM, HIGH): towering
+  cumulus with flat bases and round crowns, lit from above and below.
+  At HIGH the deck casts its own shadows on the city, shows in the
+  reflections, and a weather front crosses the sky before each spell of
+  rain or snow: a band of dense cloud coming up the wind with a dark
+  storm line, anvils on its tallest towers and a veil of rain under it.
+- Natural turning on foot: the body turns with its own weight, the walk
+  follows it round a curve, a sharp turn from standing steps round on
+  the spot, and the body leans into the turn. Turning on foot on the
+  Gameplay tab: NATURAL, or QUICK for the turning as it was.
+- The driver's feet work the pedals: the right foot between the
+  accelerator and the brake, the left on the clutch at a change.
+- A side mirror shows your own car's flank along its inner edge, and
+  under the High lighting the car itself; with the ray traced
+  reflections the mirror is traced.
+- Cast models (Advanced > Characters): DETAILED draws the cast in the
+  game as its cut-scene models, with their heads, fingered hands and
+  sharper textures.
+- Interiors lit by their own light: under the High lighting a room
+  lights the people and cars in it from its painted light, place by
+  place, they cast soft shade on it, its lamps give their highlights,
+  the eye opens indoors and the air is the room's, not the city's.
+  Relight prelit parts (off by default) makes a room's painted light
+  again from its lamps, with the day through its windows.
+- Anti-aliasing: FSR 3.1 NATIVE AA, the picture at its own resolution
+  through FSR 3.1; OFF and 2x MSAA beside it.
+- Dynamic resolution on the Display tab: with FSR 3.1 the resolution
+  follows the frame time.
+- Reflection quality TRACED goes with the ray traced reflections,
+  traced ambient occlusion can run at half resolution (OFF / HALF /
+  FULL), and variable rate shading is an option (off by default).
+- The graphics benchmark draws the same frames on every PC, times the
+  options one by one at a day and a night view, suggests more than a
+  preset (single steps down that are hard to see, the dynamic
+  resolution, steps up with time to spare), and checks a suggestion it
+  applied at the next start. A first start aims it at the display's
+  refresh rate.
+- After a crash in the graphics driver as the texture conversion
+  started, the crash page offers to convert on the CPU instead
+  (Texture conversion on the GPU, Advanced > Graphics).
+
+### Changed
+- On Linux, Windows and the PS5 the remaster's graphics are drawn by
+  deferred lighting, the same picture for less of the GPU's time. The
+  original's lighting, MSAA, VR, macOS and the phones draw as before.
+- Anti-aliasing is temporal by default, without MSAA; ORIGINAL keeps
+  4x MSAA and LOW runs none.
+- Street lamps light the street between them, not a small pool under
+  each mast.
+- Struck enemies give with the rounds, step back, and fall to the heavy
+  ones, the round leading the fall.
+- Kerbs are taken by the tyre and the wheel: the tyre folds round the
+  edge, the wheel rides up on its spring, and a car driven aslant onto
+  or along a pavement no longer hops, rocks or is thrown.
+- In the first person the driver's eyes sit over the wheel and the
+  dashboard.
+- The indicators' tick is louder from the seat.
+- Work in the background (the texture cache, the lighting bake, the
+  mods' images) holds back while the frames suffer, and the menu's
+  badge lists each task: no more menu at one frame a second on a weak
+  GPU.
+- On a CPU with slow and fast cores the frame's threads keep to the
+  fast ones.
+
+### Fixed
+- On some Macs the game did not start ("static world pipeline").
+  MoltenVK's own messages are in the log now.
+- The hospital's patients lie in their beds.
+- The hospital's main stair climbs to the ward floor.
+- Big Walter is no longer held in place by every hit.
+- McCormack, hit on the gun arm, no longer puts his hands up and stands
+  there unkillable: a hit disarms no mission character on its way.
+- The gangs shout the right lines for the story: Frank's enemies no
+  longer say Hammond's name at first sight.
+- No rain or snow inside a car's cabin.
+- Rain no longer splashes in the air over the Embankment.
+- No dark ring round the camera on a wet street.
+- From the seat, a door's window no longer shows the road's leaves
+  blown up over the pane.
+- Lines of light across the floor and down the arches of St Pancras's
+  arcade.
+- Blocks that only cast a shadow cast it from every heading.
+- The wall round a lit window no longer sparkles.
+- The clouds no longer jump when the weather changes their set, nor
+  their shadows.
+- Strand hair: no pale patch over an ear, no box round the eyes, a
+  buzz cut keeps its stubble, and dark hair no longer shines white or
+  silver.
+- A lamp that reaches your car's cabin casts its shadow first, and a
+  room's lamps under the road no longer glow through the street.
+- A part of the world loaded again is there at once, not faded in.
+
+### Performance
+- Deferred lighting takes 0.5 to 3 ms off a frame's GPU time on a
+  desktop card, and the frame is recorded on several threads at once.
+- The traced sun shadows at half rate, the sun's shadow maps without
+  the casters hidden behind the buildings, the local lights, the
+  mirrors and the lit passes without work no pixel reads.
+- The clouds' LOW costs half of MEDIUM.
+- A room's light is kept for the session, so a street streamed again
+  bakes nothing.
+- The mods' placements are loaded, drawn and felt only near you.
+
+### PS5
+- Deferred lighting by default; a first start's volumetric clouds at
+  MEDIUM.
+
+### Mods
+- Mod API 0.142 to 0.156: a placement turns round an axle (a wheel
+  and its gondolas, online too) and tells its clock; a mod's people
+  play its models' clips, wear clips in layers over what they do
+  (carrying a tray as they walk), are sent to stand at a place and
+  find their way round what stands between; the mods hear what the
+  pedestrians hear (a shot, a blow, an explosion) and their people
+  cower, put their hands up and say the disc's lines; a mod's copy of
+  one of the disc's files under a name of its own; escalators that
+  carry people; a placed interior lit by its own bake; a mod's glass
+  as clear glass with rain running down it (Glass panes, the Lighting
+  group's EXTRA HIGH) and its mirrors traced with the ray traced
+  reflections.
+- The London Underground 0.7.0: King's Cross St. Pancras on the
+  Metropolitan line, escalators with moving steps and handrails,
+  handrails on the stairs, and people keeping left.
+- London's monuments 1.2.2: the Victoria Memorial's water stays inside
+  its basin's rim.
+- Cars converted from Assetto Corsa: the driver's hand takes the car's
+  own gear lever to its gear and the indicator stalk, the pedals,
+  paddles, clutch and handbrake move, the dashboard's tell-tales and
+  dials light, the needles follow the revs and the speed, the car's
+  own indicator tick is heard, a door card opens with its door, and
+  the driver sits under its maker's eyes. Materials its maker blends
+  or cuts out are drawn so.
+- Update them from the mods page.
+- New on the mods page:
+  - The London Eye, as the packages ship it.
+  - Pubs & bars: every pub and bar of London to walk into, sixty of
+    them, each with a front of its own and a room behind it with its
+    bar, pumps and seats. The one you walk into is full: regulars at
+    the tables, the fruit machine, the darts and the fire, staff who
+    pull you a pint, a jukebox, the murmur and the regulars' talk. A
+    shot empties it in a panic. On the map view and the minimap.
+  - McDonald's: the twelve McDonald's of London as they were in 2002,
+    each with its front, counter, menu boards, kitchen, dining room
+    and basement. Customers queue, order, carry their trays and eat,
+    the crew in their caps serve and call the kitchen, and you can
+    order too. On the map view and the minimap.
+
 ## 0.5.0
 
 ### New
