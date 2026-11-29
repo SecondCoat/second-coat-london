@@ -2,6 +2,9 @@
 
 ## 0.6.1
 
+A hotfix for Windows and Linux. The other platforms get the same build,
+with its faster first start and the new mod API.
+
 ### Fixed
 - On some AMD graphics cards under Windows (older Radeons on AMD's own
   driver) the game could crash as it built its texture cache. On those
@@ -9,9 +12,9 @@
 - The texture cache's first build runs at full speed again behind the
   loading screen. 0.6.0 held it back there as it does in the menu and
   in play, which made the first start much slower.
-- A crash report now says more when the game stops answering or is
-  closed by Windows: how long a frame had hung, and the error that
-  ended the game with where it came from.
+- A crash report now says more when the game stops answering: how
+  long a frame had hung. On Windows it also names the error that ended
+  the game and where it came from.
 
 ### Mods
 - Mod API 0.156 to 0.157: a mod's placed model can plant trees and
