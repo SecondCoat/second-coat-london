@@ -1,5 +1,56 @@
 # Changelog
 
+## 0.6.2
+
+### New
+- On-foot camera on the Gameplay tab: OVER THE SHOULDER as before, or
+  CENTRED, the player in the middle of the screen with the free view
+  kept. Aiming still goes over the shoulder.
+- Rebinding a control onto a button another action already uses asks
+  first: the row reads "ALSO <action>: SWAP?", confirm swaps the two,
+  back cancels.
+- The performance overlay (F3) shows each GPU pass's draw calls and
+  triangles, and how much the culling left out.
+
+### Changed
+- Occlusion culling is always on; its option is gone.
+
+### Fixed
+- On some AMD graphics cards under Windows the game could crash at the
+  main menu as it built its graphics, and the window could stop
+  answering for half a minute at the start. The graphics are now built
+  beside the window, which keeps answering.
+- Crouch and Take Cover bound to the d-pad no longer zoom the camera
+  as well.
+- Every shader is now optimized on Windows, Linux and the PS5, as the
+  lighting's already were. 0.6.1 lost the graphics device on an NVIDIA
+  card whose settings used two that were not (traced ambient occlusion
+  at half resolution and variable rate shading).
+- When the graphics device is lost, the crash report says which pass
+  the GPU was in, and on NVIDIA under Windows it carries the GPU's own
+  crash dump.
+
+### Performance
+- The London Underground's trains running beneath the street are no
+  longer drawn while you are above ground: they could push the GPU's
+  time to 60 ms and more in bursts while driving.
+- The Underground's stations and other mods' interiors are drawn only
+  while they can be seen, and the city's parts the view cannot reach
+  are left out.
+- The reflections draw less: each face of the reflection probe leaves
+  out what is hidden or too small to see, and the traffic in it is
+  drawn coarser.
+- Large models of mods get coarser versions for the distance, made
+  once and kept in the cache.
+
+### Mods
+- Mod API 0.157 to 0.158: an interior placement takes portals, its
+  openings, and is then drawn only while one of them is in view or you
+  are inside.
+- London Underground 0.8.0: its stations have portals, so they are
+  drawn only from underground or while a way down is in view. Update
+  it from the mods page.
+
 ## 0.6.1
 
 A hotfix for Windows and Linux. The other platforms get the same build,
