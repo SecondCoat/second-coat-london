@@ -1,5 +1,42 @@
 # Changelog
 
+## 0.6.3
+
+### Changed
+- With the generated trees, hedges stand as narrow walls behind the
+  pavement, not as wide bushes over it, and trees keep their lower
+  trunks clear of side branches and leaves.
+
+### Fixed
+- On Android phones with a Snapdragon 8 Gen 2 or 8 Gen 3 the game
+  stopped at "PREPARING THE GRAPHICS" on every start. It starts now.
+- On Android the first start no longer shows "not responding" while it
+  prepares the graphics, and quitting during that time no longer
+  crashes.
+- A PC without Vulkan (a virtual machine, Remote Desktop, a missing
+  driver) is told so and what to do, instead of being offered a crash
+  report.
+- The centred on-foot camera takes effect as soon as it is chosen in
+  the options, not only when a game starts.
+- At Low and Medium shadows the parked cars cast theirs again: a
+  street's pedestrians and birds no longer take every shadow.
+- Under a low morning sun cars and pedestrians cast their full
+  shadow, not a quarter of it.
+- The Embankment's lanes stayed dry and without puddles in the rain;
+  they get wet now.
+- McCormack's lockup, the cargo ship's hold, Charlie's depot and the
+  Soho restaurant's entrance hall are lit and kept dry as the rooms
+  they are, not as streets under the sun.
+- Dark specks no longer show through a distant tree's crown.
+
+### Mods
+- Mod API 0.158 to 0.159: a placement can stay in the world wherever
+  you are (its cuts and collision too), and the draw distance has no
+  4 km limit any more.
+- The London Eye 1.4.0: only its own Eye is seen, from every distance;
+  from about two kilometres away the original's showed beside it.
+  Update it from the mods page.
+
 ## 0.6.2
 
 ### New
