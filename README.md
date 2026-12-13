@@ -41,23 +41,22 @@ help, multiplayer sessions and mods
 
 ## Original or remaster: your choice
 
-On its first start the game asks which picture you want, with these two
-stills of the same spot on Westminster Bridge:
+On its first start the game asks which picture you want: the remaster's or
+the original's. The same moments in both, under the same sky:
 
 | Remaster | Original |
 | --- | --- |
-| ![Westminster Bridge in the remaster's graphics](screenshots/look-remaster.webp) | ![Westminster Bridge in the original's graphics](screenshots/look-original.webp) |
+| ![Westminster Bridge in the remaster's graphics](screenshots/westminster-remaster.webp) | ![Westminster Bridge in the original's graphics](screenshots/westminster-original.webp) |
+| ![The Mall in the remaster's graphics](screenshots/the-mall-remaster.webp) | ![The Mall in the original's graphics](screenshots/the-mall-original.webp) |
 
-- **Remaster**: physical lighting, global illumination, shadows, ray traced
-  reflections on GPUs that support them, real rain and wet streets, FSR and
-  HDR, tuned to your GPU.
+- **Remaster**: physical lighting, global illumination, shadows,
+  volumetric clouds, generated trees, ray traced reflections on GPUs that
+  support them, real rain and wet streets, FSR and HDR, tuned to your GPU.
 - **Original**: the PlayStation 2's picture as it was, only sharp and wide,
   at your resolution and frame rate.
 
 Either can be changed later with the Graphics preset on the options'
 Graphics tab, and every setting can be tuned on its own.
-
-![Soho at night in the rain](screenshots/night-rain.webp)
 
 ## What stays, what changes
 
