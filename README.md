@@ -22,9 +22,6 @@ help, multiplayer sessions and mods
   recommended ones in one go, turn them on and off, and unlock the HD
   textures and generated materials with your own disc. Download it from the
   top of the [download page](https://secondcoat.dev/second-coat-london/download/).
-- **RecompLauncher**: Second Coat: London is also listed there.
-
-  <a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
 - **PS5**: on a jailbroken PS5 as the homebrew title "Second Coat: London"
   (PPSA99020), installed through
   [ProsperoStore](https://prosperostore.net/app/PPSA99020/) or
