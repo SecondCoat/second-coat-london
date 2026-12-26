@@ -6,11 +6,11 @@
   "applicationDrmType": "free",
   "attribute": 0,
   "attribute2": 0,
-  "attribute3": 524352,
+  "attribute3": 64,
   "conceptId": "99020",
   "contentBadgeType": 1,
   "contentId": "IV0000-PPSA99020_00-SECONDCOATLONDON",
-  "contentVersion": "01.006.003",
+  "contentVersion": "01.007.000",
   "downloadDataSize": 256,
   "gameIntent": {
     "permittedIntents": [
@@ -35,5 +35,5 @@
   "sdkVersion": "0x0000000000000000",
   "titleId": "PPSA99020",
   "versionFileUri": "",
-  "getawayVersion": "0.6.3+7ad83aa"
+  "getawayVersion": "0.7.0+9335518"
 }
