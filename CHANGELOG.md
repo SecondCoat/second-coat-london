@@ -1,5 +1,284 @@
 # Changelog
 
+## 0.7.0
+
+### New
+- Volumetric smoke (the Atmosphere group's HIGH, and the Graphics
+  preset's HIGH): tyre smoke, the dust of crashes and bullets, a
+  burning car's column, steam, the world's fires and the exhausts near
+  you are real smoke in three dimensions, billowing and lit through by
+  the sun and the street. Every puff is stirred by the cars driving
+  through it and their wakes, and held off by the walls and the
+  ground. In the cut-scenes cigars and cigarettes give a thin thread
+  that curls and follows the hand, and a breath of smoke.
+- Blowing snow: the wind lifts the lying snow and sweeps it along the
+  ground, walls and cars shelter it, moving cars push it aside and
+  drag it in their wake, and tyres throw up powder. At its HIGH the
+  wind heaps and scours the deep snow and drives streaks of powder
+  over it. The Atmosphere group sets it.
+- Snow quality (Advanced, beside Deep snow): the snow's sheen and blue
+  hollows, its fine relief and ripples, and the tracks' own shade.
+- FSR 4 on AMD cards that offer it: natively on Windows, and on Linux
+  as the Upscaling row's FSR 4 levels marked EXPERIMENTAL. Where it
+  cannot run, FSR 3.1 takes its place.
+- Blood by what made the wound: a shot sprays through onto the wall
+  behind, a beating splashes aside and gets wetter with each blow, a
+  blade throws a sheet, fists draw little, and the drops leave their
+  marks where they land.
+- Options > Controls > Controllers lists the connected devices, each
+  on or off, with a mark on the one giving input. Steering wheels,
+  pedals and shifters start off: a pedal at rest no longer turned the
+  camera or walked the player by itself.
+- VR: haptics in each hand (a shot in the hand that fired it), the body
+  under your eyes when you look down, a body of only hands and
+  weapons if you prefer, and a VR tab in the options (resolution, HUD,
+  snap or smooth turning, body, steering, haptics). With a pair of
+  guns the second is held in the left controller and fires along its
+  own barrel.
+- Touch controls: one thumb aims and fires (a drag that starts on
+  FIRE, AIM, RUN, COVER or the throw turns the camera), lock-on works
+  by touch, the buttons are pictures that show only when they are of
+  use, in the car pedals for the accelerator and the brake, and a
+  TOUCH tab in the options moves them where you want them.
+- Apply asks to restart when the saved settings wait for one: RESTART
+  NOW, or IGNORE. Where the game cannot restart itself (the PS5, the
+  phones) it asks you to.
+- The Graphics preset's EXTRA HIGH, above HIGH: an 800 m view, whole
+  hedges, the finest shadow cascades and the Lighting group's EXTRA
+  HIGH.
+- Light count on the Advanced graphics page: how many local lights a
+  frame may light (128 to 1024).
+- Shader quality on Android and iOS: Full, or Lean, a lighter lit
+  shader for phones and tablets. A new installation starts on Lean.
+
+### Changed
+- Reflections hold still and stay sharp: every reflection is kept over
+  frames, the street's and the river's mirror too, and stochastic
+  screen reflections with AMD's denoiser are on, so windows reflect
+  better and steadier on the move. Windows reflect the street round
+  them without blocky roofs flipping in them while driving, the traffic
+  in the reflections no longer moves in steps, and the nearby
+  reflections no longer fade in and out while you stand still.
+- A wet street reflects to 110 m and the reflection fades out instead
+  of ending in a line across the road. The water lies on the paving's
+  relief and wears unevenly, so each slab breaks the reflection and the
+  lamps' glints its own way. The wet grit's glints up close come with
+  the Lighting group's HIGH and above.
+- Reflections HIGH keeps the street mirror and the nearby reflections;
+  a settings file at the old HIGH gets them once. With the reflections
+  off no screen reflection is left on the windows.
+- A mod's interior (a shop, a pub, a station) has a reflection of its
+  own: its floor no longer mirrors the street, the sky and the lit sign
+  outside, nor shows a pale band beside every person on it. With ray
+  tracing on, what the screen cannot reflect is traced.
+- Under the High lighting the lights add up as light: two lamps on a
+  wall no longer give several times the light of one, and a wall the
+  sun meets at an angle no longer darkens too fast. Ambient occlusion
+  and the bounced light are counted once, and the bloom, lens dirt,
+  light shafts and flares open and close with the eye's adaptation.
+- The post-processing group's local tone mapping makes way for local
+  exposure: bright areas are pressed down and dark ones lifted where
+  they are.
+- The cars' headlamps look like lamps, a bulb before its reflector
+  behind fluted glass, not white discs, with a halo in the rain and a
+  tint of each car's own; their beam on the road is weaker and even.
+- 512 local lights a frame (256 on phones): a night drive often had
+  more lamps about than the 256 before.
+- Fair-weather clouds are heaps in three dimensions at every level, and
+  a weather front's storm has a natural look.
+- Free roam starts under the sky of a random mission, as in the
+  original, not always the same sunny morning.
+- With the generated trees, the parks are closed: no sky between the
+  trunks (St James's Park seen from The Mall, Hyde Park), shrubs along
+  the parks' edges and under the walls of trees, Hyde Park's stacked
+  hedges grow from the ground, and lawn covers the cracks round them.
+  A far tree is lit as the tree itself, and no bare branches float in
+  mid-air in winter.
+- The remaster's police: a patrol that sees a crime, or that you ram,
+  joins the chase whatever the heat, and a witnessed crime starts a
+  pursuit from heat 25. Patrols no longer vanish as soon as they are
+  out of sight; in a pursuit they drive by road on their sirens to
+  where you were last seen, their crews stay in the car unless you are
+  on foot or all but standing, and more cars come with the heat. In
+  free roam a pursuit lasts 20 s without contact, and the two nearest
+  patrols answer a car theft. A mission's police can be shaken off as
+  before.
+- Traffic: cars no longer drive through each other at junctions, one
+  of two cars that meet waits, and the three-point turns are gone:
+  parked and wrecked cars, and your own standing car, are passed over
+  the centre line when the way is clear.
+- Wall cover: a shot round a wall's end leaves from past its end, not
+  into the wall; a doorway's edge is an edge you can step out past or
+  fire blind round; stepped out by the stick with a gun drawn, the body
+  aims with the view. Enemies duck into a crouched cover and rise from
+  it by the crouching clip, not at once.
+- Steep stairs are climbed at the pace of the original's climbing
+  clips, no longer hopped up from tread to tread.
+- The chase camera comes fully to rest: it no longer crept on for
+  seconds, which shimmered in the car's reflections.
+- Cut-scenes: the camera's exposure holds every face in the frame, so a
+  face by a window and the street outside no longer burn white. The
+  world round every place a scene cuts to is loaded before the cut; a
+  cut that is not ready waits behind the loading screen with the
+  soundtrack paused, instead of the city streaming in on screen. The
+  light on a character no longer jumps as the cast moves.
+- The Advanced tab keeps the choices that are the player's, some 43
+  rows instead of 118; Strand hair and Ray tracing are groups on the
+  Graphics tab, and Vehicle damage is on the Gameplay tab under
+  Assists.
+- The first start's look page shows two views of each look,
+  Westminster Bridge and The Mall.
+- The packages carry London's baked lighting: the High lighting no
+  longer bakes it on a first start, on the phones neither.
+- On Windows and Linux there is a package per CPU level: the default
+  for most PCs, one for older CPUs, and two for newer ones. A CPU too
+  old for its package is told which one to take.
+- Android: a new installation starts without strand hair and without
+  indirect light; a start that fails while preparing the graphics steps
+  down on the next one and says so on the main menu.
+- iOS: strand hair is off by default; a new installation starts on the
+  MEDIUM preset from the A16 and on every M chip, older ones on the
+  lighter graphics. The menus and the touch buttons keep inside the
+  notch.
+- On phones the player's car is not drawn into its own side mirrors:
+  it took a fifth of the GPU's time on an iPhone.
+- The drops on the lens are off by default and come with the
+  Post-processing preset's CINEMATIC alone.
+- The Android and iOS apps have the PS5 title's icon.
+- macOS draws the remaster's graphics by deferred lighting, as Linux,
+  Windows and the PS5 do.
+
+### Fixed
+- The game did not run on a Mac: the graphics did not come up, and
+  then the device was lost within seconds or the picture had black and
+  magenta patches. It starts and keeps running now, and a first start
+  no longer shows the spinning wheel for some 40 s while it prepares
+  the graphics.
+- On some Android tablets with an Adreno 650 the game crashed while
+  preparing the graphics, or ran at about 10 frames a second; on some
+  phones and tablets with a Mali GPU it died there too. Such devices
+  started and played in our tests.
+- On iOS the app ended before its window opened.
+- On Android the touch buttons were missing, and so were the
+  subtitles, the prompts, the street life and the grass, tree and
+  glass data, while the lighting was baked again on the device.
+- On Windows VR fell back to the screen whatever runtime was active:
+  the package now carries the OpenXR loader.
+- The lighting's bake no longer runs out of memory: it waits for the
+  loading screen and goes in blocks when memory is short. A texture
+  that finds no memory waits and goes up a level smaller, where it
+  ended the game, and far textures give up their sharpest level when
+  memory runs short.
+- In the shade on the deferred path the darkest parts were nearly
+  black.
+- Frank turned nearly black in McCormack's lock-up, and the cast in the
+  lab of one of Frank's cut-scenes; a pedestrian could glow white
+  indoors, and people on a mod's underground platform far under the
+  street were black at night.
+- Under a broken cloud deck all the shade round you no longer
+  brightens or darkens at once as you pass under a cloud's edge.
+- A damaged car's doors and boot lid no longer cast shadows of their
+  own as blocks beside it, and a car beside a street lamp no longer
+  throws a shapeless block.
+- Distant cars' tail lamps no longer flicker, and brake lamps no longer
+  blink.
+- FSR 3.1 and the TAA no longer smear glass, water, glows, particles,
+  smoke and hair, and a camera cut no longer leaves a frame of motion
+  blur or ghosts of the shot before.
+- A car passing by no longer leaves white patches in the windows'
+  reflections, nor wobbles a curved roof's traced reflection.
+- With MSAA no thin fringe runs along wet ground and cars' outlines.
+- Patches of another facade's windows no longer show through the upper
+  floors of a frontage.
+- A mod's shop front, where the disc had lit windows, is no longer
+  painted flat white in the traced reflections, and no ground cover
+  grows in doorways or under a roof.
+- Turning ambient occlusion off turns off nothing else, and when FSR
+  3.1 cannot run the picture is still upscaled and smoothed.
+- Missions: a retry no longer blows up a parked car against a barrel
+  and wakes the guards; the getaway cars leave the depot through its
+  gate instead of ramming it; a saved game at the warehouse no longer
+  sets off a wreck again and alerts the gang before you arrive; the
+  stair into the cargo ship's cabin climbs to its top, and the cabin is
+  drawn from there; mission characters no longer stand for good off
+  their path.
+- Black Monday: its missions were checked through and what held them
+  up was fixed: race opponents drive the course, keep their place and
+  no longer fall through the world, and a wreck no longer finishes;
+  characters walking a path keep to it; Sam takes occupied cars in two
+  more missions.
+
+### Performance
+- The packages are built with a profile of the game played, for speed:
+  about 6 % less CPU time on Linux and Windows. macOS, Android and iOS
+  are built with it too.
+- The default Windows and Linux package takes 3 to 5 % less CPU time
+  on the main thread than the one for older CPUs.
+- Strand hair behind walls or out of view is neither posed nor
+  simulated, far figures' strands give way to their hair cards, and a
+  slow frame no longer makes the hair slower and the next frame slower
+  still (down to 3 frames a second).
+- Mods' buildings come in without hitches: their uploads are spread
+  over the frames, the openings they cut stay in the city, their
+  collision is built when something first touches it, and only what
+  changed is looked at again.
+- People that the view cannot see are not posed, nor are mods' moving
+  models in rooms out of sight.
+- Mods' scripts are compiled once and kept, and after a hitch they
+  catch up two steps, not four.
+- A cut-scene loads only what its next shots show, less than half of
+  what it held.
+- The generated trees' leaf cards are cut to their leaves: about 0.2 ms
+  of the GPU off a park view at 1440p.
+
+### PS5
+- From this version on the launcher updates the title itself: a newer
+  release is downloaded, its signature checked, and the title starts
+  again on it.
+- The title's graphics driver is RADV from a newer Mesa, which puts a
+  large allocation together from pieces of free memory: rain no longer
+  ends a drive for want of one. The first start after updating compiles
+  the shaders again.
+- Free roam should no longer run out of memory as it loads, a first
+  start with no shaders compiled yet included: memory is kept back for
+  the graphics and fewer shaders compile at once.
+- Installing the HD textures no longer fails with "Broken pipe", and an
+  install that does not fit says so before it starts.
+- The disc helper starts on firmware 14.x, up to 14.42.
+- Rain costs less: the wet ground's reflections are traced only where
+  the screen has no answer, and the rain's sound no longer takes 4 to
+  5 ms a frame.
+- A new installation runs at 60 fps by the dynamic resolution, and
+  starts without the volumetric smoke (still in the options).
+- A frame of 80 ms every 2 seconds, from the log, is gone.
+- The title no longer turns the system's variable refresh rate off.
+- The side mirrors cost less, and a first start sets the reflection
+  probe to TRACED.
+
+### Mods
+- Mod API 0.159 to 0.160: a car's headlamps can be Xenon or LED in its
+  `vehicle.ron`; a placement hidden in the world stays loaded, so a
+  train's doors or a shop's shutters hide and show at once; a
+  placement's cuts open the city wherever you are; a model's node can
+  end its faces' draw distance (`far`); a mod's zones and trains come
+  alive only while you are inside one of that mod's interiors; scripts
+  are compiled once and cached, catch up two steps after a hitch, and a
+  script file that is bytecode is refused.
+- London ground 0.15.0: the leaves on the ground are whole leaves,
+  strewn one by one.
+- London Underground 0.8.1 and Pubs & bars 0.1.1: lighter to draw. The
+  train cars have a quarter of the triangles, a pub's bottles and rooms
+  are drawn only from nearby, and the stations and pubs come alive only
+  for a player on foot at their doors, not while you drive past.
+- Car pack 0.2.2: its cars' headlamps look like lamps, as the game's
+  own do now.
+- Strand hair 2.0.1: Jake is clean-shaven as painted, his beard no
+  longer over his lips, and Liam's twists are his hair, not a hat.
+- New: Piccadilly lights 1.0.0. Piccadilly Circus's signs light up at
+  night and throw their colours on the Circus, its cars and its people,
+  and the facades round it are floodlit.
+- Update them from the mods page.
+
 ## 0.6.3
 
 ### Changed
