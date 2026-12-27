@@ -1,5 +1,95 @@
 # Changelog
 
+## 0.7.1
+
+### Changed
+- Smoke is softer and there is less of it: a crash or a bullet's hit
+  raises less dust, spinning tyres burn white and billowing, and what
+  stands between the sun and the smoke shades it. The disc's own
+  impact puffs and glow are left to the Original look.
+- Drums, gas bottles, glass and ammunition react to gunfire, blasts and
+  cars in both games: gas leaks, glass bursts and ammunition burns.
+
+### Fixed
+- On Linux the newest AMD cards, those FSR 4 runs on natively, crashed
+  at start-up.
+- On Windows the strand hair could lose the graphics device with a
+  recent NVIDIA driver.
+- Buildings at the end of a street no longer flicker.
+- Faint smoke no longer ends in a sharp disc on a dark street.
+- Wet car glass no longer sparkles with the open sky in a tunnel.
+- Dirt and tyre marks laid over the ground no longer float with a
+  shadow of their own: they are lit as the ground under them, without
+  a straight edge in the shade, and lying snow covers them.
+- The men upstairs in the drug factory can be shot from the yard:
+  shots and sight lines go through the doors and windows from where
+  the shooter stands, as in the original.
+- Someone fighting at your side points the gun at whom they fight, not
+  at where you aim.
+- A gun being reloaded goes with the hand instead of staying turned
+  to the aim and lying twisted in it.
+
+### Black Monday
+- Its London has the grass, the generated trees and the London ground
+  mod, as The Getaway's has.
+- In the High look its blasts, fires and burning people are fire and
+  smoke in three dimensions, as The Getaway's are.
+- Guns: Mitch starts with his Glock and his MP5, keeps both, and a gun
+  he walks over gives him rounds for his own of that kind. Every gun
+  has the disc's own rounds and damage, and is aimed, fired, reloaded,
+  carried and swapped in the disc's own clips, with their own reload
+  sounds and the other hand round the gun; so are the jabs, the raised
+  guns and blind fire over and round a wall.
+- Fighting: blows follow on as on the disc, enemies strike one at a
+  time and as hard as their rank, and cover has its own stances. The
+  cuffed fall and lie on the floor instead of freezing in mid-fall, and
+  the police cuff the gang themselves.
+- Enemies fight whoever is nearest, and alerted ones walk on along
+  their route: Harvey survives the courtyard in the first mission, and
+  its boss can be killed. The armed police no longer stay in the flat's
+  doorway, the flat's stair can be climbed, and Mitch climbs out over
+  the attic window's ledge.
+- Resting at a wall and healing go by the disc's rules, in each
+  character's own clips: healing goes on while others shoot at each
+  other, works crouched behind a low wall, and a medi box gives all
+  your health back.
+- The partners start in their seats, ride along into the next mission
+  and get out by rear doors that open, hinged or sliding.
+- A new game no longer plays a scene of the first mission before it
+  starts.
+- The camera on foot stays inside walls and ceilings, and the rooms
+  round you are always drawn; a restart in the courtyard no longer
+  leaves most of it undrawn.
+- When a mission drives your car for you, the traffic keeps off its
+  path.
+- The torch is a soft hot spot in a weak spill, not a white disc.
+
+### Mods
+- Mod API 0.160 to 0.165: a mod can draw the characters' heads and
+  hands larger or smaller; fighters in groups who fight, defend, flee
+  or surrender, chase and flee in cars and shoot from them; zones,
+  several objectives, checkpoints and a camera for a mod's own
+  cut-scenes; props that are pushed, carried and thrown; the world can
+  be asked for lines of sight, the ground and a way to walk, and blown
+  up or set on fire; a mod can tell which game is played; and a person
+  playing a clip can be moved without ending it.
+- London ground 0.16.1: for Black Monday too, and fewer leaves, above
+  all along the walls and kerbs.
+- Cheats 1.2.0: plays under Black Monday too, with its own cars and
+  guns.
+- McDonald's 0.2.0: customers walk all the way to their seats, between
+  the tables and along a booth's bench, and nobody sits in the air
+  over a basement seat.
+- Pubs & bars 0.1.2: the regulars at a bar sit on its stools again,
+  not beside them.
+- Update them from the mods page.
+- New: Smaller heads 1.0.0, for Black Monday, whose people have large
+  heads for their bodies: everyone's head is drawn a little smaller, in
+  play and in the cut-scenes (90 % by default, 85 to 100 % in the mods'
+  settings, F5). What a shot hits stays the same. The game ships it,
+  on in a new installation; in an existing one turn it on in the Mods
+  tab.
+
 ## 0.7.0
 
 ### New
