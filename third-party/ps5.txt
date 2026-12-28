@@ -727,7 +727,7 @@ Apache License
 
 ========================================================================
 Apache License 2.0 (Apache-2.0)
-Used by: getaway 0.7.0+9335518
+Used by: getaway 0.7.1+56ff032
 In: mobile/getaway-mobile/cpp/spirv-tools/LICENSE
 ========================================================================
 
@@ -6642,7 +6642,7 @@ SOFTWARE.
 
 ========================================================================
 MIT License (MIT)
-Used by: getaway 0.7.0+9335518
+Used by: getaway 0.7.1+56ff032
 In: tools/fsr4/licenses.txt
 ========================================================================
 
@@ -6674,7 +6674,7 @@ SOFTWARE.
 
 ========================================================================
 MIT License (MIT)
-Used by: getaway 0.7.0+9335518, getaway-texgpu 0.1.0
+Used by: getaway 0.7.1+56ff032, getaway-texgpu 0.1.0
 In: crates/getaway-texgpu/shader/LICENSE
 ========================================================================
 
@@ -10915,7 +10915,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ========================================================================
 SIL Open Font License 1.1 (OFL-1.1)
-Used by: getaway 0.7.0+9335518, undercoat-ui 0.1.0
+Used by: getaway 0.7.1+56ff032, undercoat-ui 0.1.0
 In: assets/ui/fonts/Cabin-OFL.txt
 ========================================================================
 
@@ -11016,7 +11016,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ========================================================================
 SIL Open Font License 1.1 (OFL-1.1)
-Used by: getaway 0.7.0+9335518
+Used by: getaway 0.7.1+56ff032
 In: mods/tuning-garage/OFL.txt
 ========================================================================
 
